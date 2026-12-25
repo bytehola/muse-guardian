@@ -1,5 +1,7 @@
 # muse-guardian
 
+[Español](README.es.md)
+
 给 Muse.ai 沙盒装上探针、Hermes、保活和重建脚本，以及 **MuseAutoApprove**（自动允许审批）的 SKILL。
 
 
